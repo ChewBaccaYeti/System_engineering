@@ -30,10 +30,8 @@
     │       ├── nl-b-a-server.log
     │       ├── nl-b-p_^#^_.log
     │       ├── nl-n-rz-server.log
-    │       ├── server.log
-    │       └── server_log.txt
-    ├── columns
-    ├── columns_names
+    │       ├── server_log.txt
+    │       └── server.log
     ├── C_programs
     │   ├── algo
     │   │   ├── fibonacci
@@ -59,8 +57,8 @@
     │   │   ├── copy_file.c
     │   │   ├── read_file.c
     │   │   ├── syscall_cp_file.c
-    │   │   ├── write_file.c
-    │   │   └── wr_rd_cp.c
+    │   │   ├── wr_rd_cp.c
+    │   │   └── write_file.c
     │   ├── func_c.c
     │   ├── logic_op.c
     │   ├── loops
@@ -109,9 +107,9 @@
     │       │   └── pseudo_rand.c
     │       ├── lists
     │       │   ├── 2d_arr.c
-    │       │   ├── arrays.c
+    │       │   ├── arr_str.c
     │       │   ├── array_struct.c
-    │       │   └── arr_str.c
+    │       │   └── arrays.c
     │       ├── qualifiers
     │       │   ├── _atomic.c
     │       │   ├── const.c
@@ -120,6 +118,8 @@
     │       ├── struct.c
     │       ├── typedef.c
     │       └── vars.c
+    ├── columns
+    ├── columns_names
     ├── link_hard
     ├── link_soft -> soft_link_test
     ├── linux-file-hierarchy.png
@@ -147,13 +147,12 @@
     │   │   ├── signals.c
     │   │   ├── supervisor.c
     │   │   └── util.c
-    │   ├── stages
-    │   │   ├── s0_addrmap.c
-    │   │   ├── s1_fork.c
-    │   │   ├── s2_states.c
-    │   │   ├── s5_sched.c
-    │   │   └── s6_priv.c
-    │   └── tests
+    │   └── stages
+    │       ├── s0_addrmap.c
+    │       ├── s1_fork.c
+    │       ├── s2_states.c
+    │       ├── s5_sched.c
+    │       └── s6_priv.c
     ├── random_characters.txt
     ├── random_usernames
     ├── shell_scripts
@@ -170,6 +169,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-32 directories, 131 files
+31 directories, 131 files
 <!-- TREE-END -->
 ```
