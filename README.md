@@ -102,6 +102,7 @@
     │       │   └── main.c
     │       ├── integers
     │       │   ├── enums.c
+    │       │   ├── factorial.c
     │       │   ├── fix_width_integers.c
     │       │   ├── math_func.c
     │       │   └── pseudo_rand.c
@@ -169,6 +170,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-31 directories, 131 files
+31 directories, 132 files
 <!-- TREE-END -->
 ```
