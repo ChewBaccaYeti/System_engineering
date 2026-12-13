@@ -30,8 +30,10 @@
     │       ├── nl-b-a-server.log
     │       ├── nl-b-p_^#^_.log
     │       ├── nl-n-rz-server.log
-    │       ├── server_log.txt
-    │       └── server.log
+    │       ├── server.log
+    │       └── server_log.txt
+    ├── columns
+    ├── columns_names
     ├── C_programs
     │   ├── algo
     │   │   ├── fibonacci
@@ -57,8 +59,8 @@
     │   │   ├── copy_file.c
     │   │   ├── read_file.c
     │   │   ├── syscall_cp_file.c
-    │   │   ├── wr_rd_cp.c
-    │   │   └── write_file.c
+    │   │   ├── write_file.c
+    │   │   └── wr_rd_cp.c
     │   ├── func_c.c
     │   ├── logic_op.c
     │   ├── loops
@@ -80,6 +82,7 @@
     │   │   ├── guess_rand_num.c
     │   │   ├── interact_libs_game.c
     │   │   ├── kilo_to_pounds.c
+    │   │   ├── month_count.c
     │   │   ├── prods_bucket.c
     │   │   ├── quiz.c
     │   │   ├── radius.c
@@ -110,9 +113,9 @@
     │       │   └── pseudo_rand.c
     │       ├── lists
     │       │   ├── 2d_arr.c
-    │       │   ├── arr_str.c
+    │       │   ├── arrays.c
     │       │   ├── array_struct.c
-    │       │   └── arrays.c
+    │       │   └── arr_str.c
     │       ├── qualifiers
     │       │   ├── _atomic.c
     │       │   ├── const.c
@@ -121,8 +124,6 @@
     │       ├── struct.c
     │       ├── typedef.c
     │       └── vars.c
-    ├── columns
-    ├── columns_names
     ├── link_hard
     ├── link_soft -> soft_link_test
     ├── linux-file-hierarchy.png
@@ -150,12 +151,13 @@
     │   │   ├── signals.c
     │   │   ├── supervisor.c
     │   │   └── util.c
-    │   └── stages
-    │       ├── s0_addrmap.c
-    │       ├── s1_fork.c
-    │       ├── s2_states.c
-    │       ├── s5_sched.c
-    │       └── s6_priv.c
+    │   ├── stages
+    │   │   ├── s0_addrmap.c
+    │   │   ├── s1_fork.c
+    │   │   ├── s2_states.c
+    │   │   ├── s5_sched.c
+    │   │   └── s6_priv.c
+    │   └── tests
     ├── random_characters.txt
     ├── random_usernames
     ├── shell_scripts
@@ -172,6 +174,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-32 directories, 133 files
+33 directories, 134 files
 <!-- TREE-END -->
 ```
