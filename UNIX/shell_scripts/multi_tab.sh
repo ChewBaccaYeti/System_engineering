@@ -3,7 +3,7 @@
 quadTab() {
     local output_file="multiplication_table_sh.txt"
     
-    # Clear or create the file
+    # Update or create the file
     > "$output_file"
     
     # Print header row

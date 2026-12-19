@@ -1,0 +1,20 @@
+Apr  3 06:46:07 nginx-proxy cron[8050]: (deploy) CMD (/opt/app/scripts/cleanup.sh)
+Apr 15 05:16:02 nginx-proxy sudo[7393]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Aug 27 02:52:13 nginx-proxy sudo[2206]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Dec  1 09:09:54 nginx-proxy systemd[646]: Started Session 42 of user deploy.
+Jan 18 19:41:19 nginx-proxy cron[7163]: (deploy) CMD (/opt/app/scripts/cleanup.sh)
+Jul  7 13:43:56 nginx-proxy systemd[3720]: Started Session 42 of user deploy.
+Jun  3 15:28:42 nginx-proxy sudo[582]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Jun 17 23:34:05 nginx-proxy systemd[2530]: Started Session 42 of user deploy.
+Jun 20 19:17:25 nginx-proxy sudo[562]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Jun 27 01:23:31 nginx-proxy systemd[2222]: Started Session 42 of user deploy.
+Mar  5 09:17:17 nginx-proxy cron[8451]: (deploy) CMD (/opt/app/scripts/cleanup.sh)
+Mar  5 15:59:29 nginx-proxy sudo[1657]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+May 14 22:08:17 nginx-proxy systemd[8283]: Started Session 42 of user deploy.
+May 16 07:10:50 nginx-proxy sudo[335]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+May 24 18:16:57 nginx-proxy sudo[3378]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app
+Nov 10 21:22:59 nginx-proxy systemd[4579]: Started Session 42 of user deploy.
+Nov 28 02:23:27 nginx-proxy systemd[4314]: Started Session 42 of user deploy.
+Oct  5 12:25:37 nginx-proxy systemd[317]: Started Session 42 of user deploy.
+Sep 10 14:23:49 nginx-proxy systemd[6900]: Started Session 42 of user deploy.
+Sep 21 19:57:18 nginx-proxy sudo[9015]: deploy : TTY=pts/0 ; PWD=/opt/app ; USER=root ; COMMAND=/usr/bin/systemctl restart app

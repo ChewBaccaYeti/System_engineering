@@ -25,13 +25,16 @@
     ├── archive
     │   ├── last_changes.txt
     │   └── logs
+    │       ├── deploy_log.txt
+    │       ├── errors.log
     │       ├── log_report.awk
     │       ├── log_report.html
     │       ├── nl-b-a-server.log
     │       ├── nl-b-p_^#^_.log
     │       ├── nl-n-rz-server.log
     │       ├── server_log.txt
-    │       └── server.log
+    │       ├── server.log
+    │       └── ubuntu_log.txt
     ├── C_programs
     │   ├── algo
     │   │   ├── fibonacci
@@ -174,6 +177,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-32 directories, 135 files
+32 directories, 138 files
 <!-- TREE-END -->
 ```
