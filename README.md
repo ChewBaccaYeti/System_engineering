@@ -163,6 +163,7 @@
     │       ├── s2_states.c
     │       ├── s5_sched.c
     │       └── s6_priv.c
+    ├── quick_ref.png
     ├── random_characters.txt
     ├── random_usernames
     ├── shell_scripts
@@ -179,6 +180,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-32 directories, 139 files
+32 directories, 140 files
 <!-- TREE-END -->
 ```

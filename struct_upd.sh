@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 tree > UNIX/structure/tree.txt
-ls -lai > UNIX/structure/ls.txt
+ls -lahi > UNIX/structure/ls.txt
 
 awk '
     /<!-- TREE-START -->/ {
