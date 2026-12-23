@@ -3,7 +3,7 @@
 ![files_hierarchy](https://github.com/ChewBaccaYeti/System_engineering/blob/main/UNIX/linux-file-hierarchy.png?raw=true)
 ![Spec_perm](https://github.com/ChewBaccaYeti/System_engineering/blob/main/UNIX/linux-special-permissions-explained.png?raw=true)
 ![tee_pipe](https://github.com/ChewBaccaYeti/System_engineering/blob/main/UNIX/tee-command-explanation.png?raw=true)
-![quick_ref](https://github.com/ChewBaccaYeti/System_engineering/blob/main/UNIX/quick-ref.png?raw=true)
+![quick_ref](https://github.com/ChewBaccaYeti/System_engineering/blob/main/UNIX/quick_ref.png?raw=true)
 
 ```-
 <!-- TREE-START -->
