@@ -167,6 +167,7 @@
     ├── random_characters.txt
     ├── random_usernames
     ├── shell_scripts
+    │   ├── age.sh
     │   ├── hello.sh
     │   ├── multi_tab.sh
     │   ├── nu.sh
@@ -180,6 +181,6 @@
     ├── tee-command-explanation.png
     └── users_in_system.txt
 
-32 directories, 140 files
+32 directories, 141 files
 <!-- TREE-END -->
 ```
