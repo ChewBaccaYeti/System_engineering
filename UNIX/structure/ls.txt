@@ -1,7 +1,7 @@
-total 136
-54737622 drwxr-xr-x@ 19 venedyktmitishov  staff   608B Dec 23 17:29 .
+total 144
+54737622 drwxr-xr-x@ 19 venedyktmitishov  staff   608B Dec 25 15:56 .
  1018533 drwxr-xr-x  41 venedyktmitishov  staff   1.3K Dec 18 00:17 ..
-54737623 drwxr-xr-x@ 16 venedyktmitishov  staff   512B Dec 24 18:27 .git
+54737623 drwxr-xr-x@ 16 venedyktmitishov  staff   512B Dec 24 21:37 .git
 58951833 drwxr-xr-x@  3 venedyktmitishov  staff    96B Sep 29 22:06 .github
 56808722 -rw-r--r--@  1 venedyktmitishov  staff     6B Sep 30 15:55 .gitignore
 56808723 -rw-r--r--@  1 venedyktmitishov  staff    40B Sep 12 19:50 .hintrc
@@ -12,9 +12,9 @@ total 136
 56808804 -rw-r--r--@  1 venedyktmitishov  staff    17B Sep 12 19:50 hard_link_test
 56808805 -rw-r--r--@  1 venedyktmitishov  staff   690B Sep 12 19:50 output.txt
 58957299 -rw-r--r--@  1 venedyktmitishov  staff    98B Oct 16 18:50 quest.txt
-74615110 -rw-r--r--@  1 venedyktmitishov  staff   6.8K Dec 23 23:40 README.md
+74810613 -rw-r--r--@  1 venedyktmitishov  staff   8.2K Dec 25 15:56 README.md
 56808806 -rw-r--r--@  1 venedyktmitishov  staff    16B Sep 12 19:50 soft_link_test
-62075325 -rwxr-xr-x@  1 venedyktmitishov  staff   406B Dec 23 17:28 struct_upd.sh
+62075325 -rwxr-xr-x@  1 venedyktmitishov  staff   410B Dec 25 16:00 struct_upd.sh
 61697345 -rwxr-xr-x@  1 venedyktmitishov  staff   840B Dec 24 18:27 syscall_list.txt
 58951851 drwxr-xr-x@  3 venedyktmitishov  staff    96B Sep 29 22:06 TLA+
 54737705 drwxr-xr-x@ 19 venedyktmitishov  staff   608B Dec 23 10:04 UNIX

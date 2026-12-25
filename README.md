@@ -7,179 +7,179 @@
 
 ```-
 <!-- TREE-START -->
-.
-├── Assembly 6502
-│   ├── fib.ASM
-│   ├── instructions_arguments.ASM
-│   └── LDX_register.ASM
-├── commands_cheatsheet.md
-├── duplicates.txt
-├── hard_link_test
-├── output.txt
-├── quest.txt
-├── README.md
-├── soft_link_test
-├── struct_upd.sh
-├── syscall_list.txt
-├── TLA+
-│   └── grade_calc.tla
-└── UNIX
-    ├── archive
-    │   ├── last_changes.txt
-    │   └── logs
-    │       ├── deploy_log.txt
-    │       ├── errors.log
-    │       ├── log_report.awk
-    │       ├── log_report.html
-    │       ├── nl-b-a-server.log
-    │       ├── nl-b-p_^#^_.log
-    │       ├── nl-n-rz-server.log
-    │       ├── server_log.txt
-    │       ├── server.log
-    │       └── ubuntu_log.txt
-    ├── C_programs
-    │   ├── algo
-    │   │   ├── fibonacci
-    │   │   │   └── main.c
-    │   │   ├── fuzz_buzz
-    │   │   │   ├── f_b.c
-    │   │   │   ├── fuzz_buzz_2.c
-    │   │   │   ├── fuzz_buzz_3.c
-    │   │   │   └── fuzz_buzz.c
-    │   │   └── multi_table
-    │   │       └── main.c
-    │   ├── book
-    │   │   └── part_2
-    │   │       ├── brk_sbrk.c
-    │   │       ├── exec.c
-    │   │       ├── fork.c
-    │   │       ├── func.c
-    │   │       ├── getpid.c
-    │   │       ├── process_change_priority.c
-    │   │       ├── ptrace.c
-    │   │       └── times.c
-    │   ├── fsys
-    │   │   ├── copy_file.c
-    │   │   ├── read_file.c
-    │   │   ├── syscall_cp_file.c
-    │   │   ├── wr_rd_cp.c
-    │   │   └── write_file.c
-    │   ├── func_c.c
-    │   ├── logic_op.c
-    │   ├── loops
-    │   │   ├── for_loop.c
-    │   │   ├── nest_for_loop.c
-    │   │   └── while_loop.c
-    │   ├── main.c
-    │   ├── memory
-    │   │   ├── calloc.c
-    │   │   ├── malloc.c
-    │   │   └── realloc.c
-    │   ├── pointers.c
-    │   ├── progs
-    │   │   ├── banking.c
-    │   │   ├── calculator.c
-    │   │   ├── compound_interest_calc.c
-    │   │   ├── digital_clocks.c
-    │   │   ├── fulfill_arr.c
-    │   │   ├── guess_rand_num.c
-    │   │   ├── interact_libs_game.c
-    │   │   ├── kilo_to_pounds.c
-    │   │   ├── month_count.c
-    │   │   ├── prods_bucket.c
-    │   │   ├── quiz.c
-    │   │   ├── radius.c
-    │   │   ├── scissors.c
-    │   │   ├── temp_conver_prog.c
-    │   │   └── thread_test.c
-    │   ├── proto_func.c
-    │   ├── return.c
-    │   ├── statements
-    │   │   ├── biggest_num.c
-    │   │   ├── if_state.c
-    │   │   ├── nest_if.c
-    │   │   ├── switches.c
-    │   │   └── ternary.c
-    │   └── types
-    │       ├── bitwise.c
-    │       ├── casting
-    │       │   └── main.c
-    │       ├── datetime
-    │       │   └── leapYear.c
-    │       ├── declare_assign.c
-    │       ├── extended
-    │       │   └── main.c
-    │       ├── integers
-    │       │   ├── enums.c
-    │       │   ├── factorial.c
-    │       │   ├── fix_width_integers.c
-    │       │   ├── math_func.c
-    │       │   └── pseudo_rand.c
-    │       ├── lists
-    │       │   ├── 2d_arr.c
-    │       │   ├── arr_str.c
-    │       │   ├── array_struct.c
-    │       │   └── arrays.c
-    │       ├── qualifiers
-    │       │   ├── _atomic.c
-    │       │   ├── const.c
-    │       │   ├── restrict.c
-    │       │   └── volatile.c
-    │       ├── struct.c
-    │       ├── typedef.c
-    │       └── vars.c
-    ├── columns
-    ├── columns_names
-    ├── link_hard
-    ├── link_soft -> soft_link_test
-    ├── linux-file-hierarchy.png
-    ├── linux-special-permissions-explained.png
-    ├── names
-    ├── procctl
-    │   ├── conf
-    │   │   └── procctl.conf
-    │   ├── hello-world.cpp
-    │   ├── include
-    │   │   ├── priv.h
-    │   │   ├── procinfo.h
-    │   │   ├── sched_ctl.h
-    │   │   ├── signals.h
-    │   │   ├── supervisor.h
-    │   │   └── util.h
-    │   ├── Makefile
-    │   ├── NOTES.md
-    │   ├── README.md
-    │   ├── src
-    │   │   ├── main.c
-    │   │   ├── priv.c
-    │   │   ├── procinfo.c
-    │   │   ├── sched_ctl.c
-    │   │   ├── signals.c
-    │   │   ├── supervisor.c
-    │   │   └── util.c
-    │   └── stages
-    │       ├── s0_addrmap.c
-    │       ├── s1_fork.c
-    │       ├── s2_states.c
-    │       ├── s5_sched.c
-    │       └── s6_priv.c
-    ├── quick_ref.png
-    ├── random_characters.txt
-    ├── random_usernames
-    ├── shell_scripts
-    │   ├── age.sh
-    │   ├── hello.sh
-    │   ├── multi_tab.sh
-    │   ├── nu.sh
-    │   ├── server-stats.sh
-    │   ├── stdout_redirect.sh
-    │   └── test_vars.sh
-    ├── structure
-    │   ├── df_du.txt
-    │   ├── ls.txt
-    │   └── tree.txt
-    ├── tee-command-explanation.png
-    └── users_in_system.txt
+[drwxr-xr-x  608]  .
+├── [drwxr-xr-x  160]  Assembly 6502
+│   ├── [-rw-r--r--  718]  fib.ASM
+│   ├── [-rw-r--r--  248]  instructions_arguments.ASM
+│   └── [-rw-r--r--  266]  LDX_register.ASM
+├── [-rwxr-xr-x  23K]  commands_cheatsheet.md
+├── [-rw-r--r--   82]  duplicates.txt
+├── [-rw-r--r--   17]  hard_link_test
+├── [-rw-r--r--  690]  output.txt
+├── [-rw-r--r--   98]  quest.txt
+├── [-rw-r--r-- 8.2K]  README.md
+├── [-rw-r--r--   16]  soft_link_test
+├── [-rwxr-xr-x  410]  struct_upd.sh
+├── [-rwxr-xr-x  840]  syscall_list.txt
+├── [drwxr-xr-x   96]  TLA+
+│   └── [-rw-r--r--  985]  grade_calc.tla
+└── [drwxr-xr-x  608]  UNIX
+    ├── [drwxr-xr-x  128]  archive
+    │   ├── [-rw-r--r--  963]  last_changes.txt
+    │   └── [drwxr-xr-x  384]  logs
+    │       ├── [-rw-r--r-- 1.9K]  deploy_log.txt
+    │       ├── [-rw-r--r-- 2.7K]  errors.log
+    │       ├── [-rwxr-xr-x 1.6K]  log_report.awk
+    │       ├── [-rw-r--r--  812]  log_report.html
+    │       ├── [-rw-r--r--  10K]  nl-b-a-server.log
+    │       ├── [-rw-r--r--  10K]  nl-b-p_^#^_.log
+    │       ├── [-rw-r--r--  10K]  nl-n-rz-server.log
+    │       ├── [-rw-r--r-- 3.0K]  server_log.txt
+    │       ├── [-rw-r--r-- 9.7K]  server.log
+    │       └── [-rw-r--r--  475]  ubuntu_log.txt
+    ├── [drwxr-xr-x  512]  C_programs
+    │   ├── [drwxr-xr-x  160]  algo
+    │   │   ├── [drwxr-xr-x   96]  fibonacci
+    │   │   │   └── [-rw-r--r--  173]  main.c
+    │   │   ├── [drwxr-xr-x  192]  fuzz_buzz
+    │   │   │   ├── [-rw-r--r--  397]  f_b.c
+    │   │   │   ├── [-rw-r--r-- 1.2K]  fuzz_buzz_2.c
+    │   │   │   ├── [-rw-r--r-- 1.4K]  fuzz_buzz_3.c
+    │   │   │   └── [-rw-r--r--  927]  fuzz_buzz.c
+    │   │   └── [drwxr-xr-x   96]  multi_table
+    │   │       └── [-rw-r--r--  481]  main.c
+    │   ├── [drwxr-xr-x   96]  book
+    │   │   └── [drwxr-xr-x  320]  part_2
+    │   │       ├── [-rw-r--r-- 1.1K]  brk_sbrk.c
+    │   │       ├── [-rwxr-xr-x  920]  exec.c
+    │   │       ├── [-rwxr-xr-x  475]  fork.c
+    │   │       ├── [-rwxr-xr-x  183]  func.c
+    │   │       ├── [-rw-r--r-- 1.4K]  getpid.c
+    │   │       ├── [-rw-r--r--  787]  process_change_priority.c
+    │   │       ├── [-rw-r--r--  759]  ptrace.c
+    │   │       └── [-rw-r--r--  425]  times.c
+    │   ├── [drwxr-xr-x  224]  fsys
+    │   │   ├── [-rw-r--r-- 1.3K]  copy_file.c
+    │   │   ├── [-rw-r--r--  653]  read_file.c
+    │   │   ├── [-rw-r--r-- 1.3K]  syscall_cp_file.c
+    │   │   ├── [-rw-r--r-- 2.5K]  wr_rd_cp.c
+    │   │   └── [-rw-r--r--  840]  write_file.c
+    │   ├── [-rw-r--r--  551]  func_c.c
+    │   ├── [-rw-r--r--  611]  logic_op.c
+    │   ├── [drwxr-xr-x  160]  loops
+    │   │   ├── [-rw-r--r-- 1.9K]  for_loop.c
+    │   │   ├── [-rw-r--r--  797]  nest_for_loop.c
+    │   │   └── [-rw-r--r-- 1.3K]  while_loop.c
+    │   ├── [-rw-r--r-- 2.5K]  main.c
+    │   ├── [drwxr-xr-x  160]  memory
+    │   │   ├── [-rw-r--r--  857]  calloc.c
+    │   │   ├── [-rw-r--r--  854]  malloc.c
+    │   │   └── [-rw-r--r-- 1.3K]  realloc.c
+    │   ├── [-rw-r--r--  772]  pointers.c
+    │   ├── [drwxr-xr-x  544]  progs
+    │   │   ├── [-rw-r--r-- 1.9K]  banking.c
+    │   │   ├── [-rw-r--r--  921]  calculator.c
+    │   │   ├── [-rw-r--r-- 1013]  compound_interest_calc.c
+    │   │   ├── [-rw-r--r--  805]  digital_clocks.c
+    │   │   ├── [-rw-r--r--  279]  fulfill_arr.c
+    │   │   ├── [-rw-r--r--  831]  guess_rand_num.c
+    │   │   ├── [-rw-r--r-- 1.2K]  interact_libs_game.c
+    │   │   ├── [-rw-r--r--  903]  kilo_to_pounds.c
+    │   │   ├── [-rw-r--r-- 1.8K]  month_count.c
+    │   │   ├── [-rw-r--r--  612]  prods_bucket.c
+    │   │   ├── [-rw-r--r-- 1.3K]  quiz.c
+    │   │   ├── [-rw-r--r--  778]  radius.c
+    │   │   ├── [-rw-r--r-- 1.5K]  scissors.c
+    │   │   ├── [-rw-r--r--  937]  temp_conver_prog.c
+    │   │   └── [-rw-r--r-- 1.0K]  thread_test.c
+    │   ├── [-rw-r--r-- 1.0K]  proto_func.c
+    │   ├── [-rw-r--r-- 1.1K]  return.c
+    │   ├── [drwxr-xr-x  224]  statements
+    │   │   ├── [-rw-r--r-- 1.3K]  biggest_num.c
+    │   │   ├── [-rw-r--r--  763]  if_state.c
+    │   │   ├── [-rw-r--r--  792]  nest_if.c
+    │   │   ├── [-rw-r--r--  839]  switches.c
+    │   │   └── [-rw-r--r-- 1010]  ternary.c
+    │   └── [drwxr-xr-x  416]  types
+    │       ├── [-rw-r--r--  615]  bitwise.c
+    │       ├── [drwxr-xr-x   96]  casting
+    │       │   └── [-rw-r--r-- 1.7K]  main.c
+    │       ├── [drwxr-xr-x   96]  datetime
+    │       │   └── [-rw-r--r--  527]  leapYear.c
+    │       ├── [-rw-r--r-- 1.1K]  declare_assign.c
+    │       ├── [drwxr-xr-x   96]  extended
+    │       │   └── [-rw-r--r-- 1.0K]  main.c
+    │       ├── [drwxr-xr-x  224]  integers
+    │       │   ├── [-rw-r--r-- 1.2K]  enums.c
+    │       │   ├── [-rw-r--r--  354]  factorial.c
+    │       │   ├── [-rw-r--r-- 1011]  fix_width_integers.c
+    │       │   ├── [-rw-r--r--  881]  math_func.c
+    │       │   └── [-rw-r--r--  678]  pseudo_rand.c
+    │       ├── [drwxr-xr-x  192]  lists
+    │       │   ├── [-rw-r--r-- 2.0K]  2d_arr.c
+    │       │   ├── [-rw-r--r-- 1.1K]  arr_str.c
+    │       │   ├── [-rw-r--r-- 1.8K]  array_struct.c
+    │       │   └── [-rw-r--r-- 1.1K]  arrays.c
+    │       ├── [drwxr-xr-x  192]  qualifiers
+    │       │   ├── [-rw-r--r--  946]  _atomic.c
+    │       │   ├── [-rw-r--r--  247]  const.c
+    │       │   ├── [-rw-r--r--  563]  restrict.c
+    │       │   └── [-rw-r--r--  424]  volatile.c
+    │       ├── [-rw-r--r-- 2.1K]  struct.c
+    │       ├── [-rw-r--r--  727]  typedef.c
+    │       └── [-rw-r--r--  392]  vars.c
+    ├── [-rw-r--r--  255]  columns
+    ├── [-rw-r--r-- 1.1K]  columns_names
+    ├── [-rw-r--r--   17]  link_hard
+    ├── [lrwxr-xr-x   14]  link_soft -> soft_link_test
+    ├── [-rw-r--r--  32K]  linux-file-hierarchy.png
+    ├── [-rw-r--r-- 6.4K]  linux-special-permissions-explained.png
+    ├── [-rwxr-xr-x  107]  names
+    ├── [drwxr-xr-x  320]  procctl
+    │   ├── [drwxr-xr-x   96]  conf
+    │   │   └── [-rw-r--r--    0]  procctl.conf
+    │   ├── [-rw-r--r--   96]  hello-world.cpp
+    │   ├── [drwxr-xr-x  256]  include
+    │   │   ├── [-rw-r--r--    0]  priv.h
+    │   │   ├── [-rw-r--r--    0]  procinfo.h
+    │   │   ├── [-rw-r--r--    0]  sched_ctl.h
+    │   │   ├── [-rw-r--r--    0]  signals.h
+    │   │   ├── [-rw-r--r--    0]  supervisor.h
+    │   │   └── [-rw-r--r--    0]  util.h
+    │   ├── [-rw-r--r--  846]  Makefile
+    │   ├── [-rw-r--r--    0]  NOTES.md
+    │   ├── [-rw-r--r--    0]  README.md
+    │   ├── [drwxr-xr-x  288]  src
+    │   │   ├── [-rw-r--r--    0]  main.c
+    │   │   ├── [-rw-r--r--    0]  priv.c
+    │   │   ├── [-rw-r--r--    0]  procinfo.c
+    │   │   ├── [-rw-r--r--    0]  sched_ctl.c
+    │   │   ├── [-rw-r--r--    0]  signals.c
+    │   │   ├── [-rw-r--r--    0]  supervisor.c
+    │   │   └── [-rw-r--r--    0]  util.c
+    │   └── [drwxr-xr-x  224]  stages
+    │       ├── [-rw-r--r--   88]  s0_addrmap.c
+    │       ├── [-rw-r--r--    0]  s1_fork.c
+    │       ├── [-rw-r--r--    0]  s2_states.c
+    │       ├── [-rw-r--r--    0]  s5_sched.c
+    │       └── [-rw-r--r--    0]  s6_priv.c
+    ├── [-rw-r--r-- 513K]  quick_ref.png
+    ├── [-rw-r--r-- 3.1K]  random_characters.txt
+    ├── [-rwxr-xr-x  357]  random_usernames
+    ├── [drwxr-xr-x  288]  shell_scripts
+    │   ├── [-rwxr-xr-x   78]  age.sh
+    │   ├── [-rwxr-xr-x   47]  hello.sh
+    │   ├── [-rwxr-xr-x  718]  multi_tab.sh
+    │   ├── [-rwxr-xr-x   79]  nu.sh
+    │   ├── [-rwxr-xr-x 3.1K]  server-stats.sh
+    │   ├── [-rw-r--r--   51]  stdout_redirect.sh
+    │   └── [-rwxr-xr-x   84]  test_vars.sh
+    ├── [drwxr-xr-x  160]  structure
+    │   ├── [-rw-r--r-- 5.6K]  df_du.txt
+    │   ├── [-rw-r--r-- 1.5K]  ls.txt
+    │   └── [-rw-r--r-- 8.0K]  tree.txt
+    ├── [-rw-r--r-- 4.4K]  tee-command-explanation.png
+    └── [-rw-r--r-- 2.7K]  users_in_system.txt
 
 32 directories, 141 files
 <!-- TREE-END -->

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-tree > UNIX/structure/tree.txt
+tree -hp > UNIX/structure/tree.txt
 ls -lahi > UNIX/structure/ls.txt
 
 awk '
