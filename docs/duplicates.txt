@@ -12,4 +12,3 @@ Hang
 Valor
 Duty
 Accept
-
