@@ -1,15 +1,15 @@
-total 48
-54737622 drwxr-xr-x@ 14 venedyktmitishov  staff   448B Dec 27 18:39 .
- 1018533 drwxr-xr-x  41 venedyktmitishov  staff   1.3K Dec 18 00:17 ..
-54737623 drwxr-xr-x@ 16 venedyktmitishov  staff   512B Dec 27 18:39 .git
-58951833 drwxr-xr-x@  3 venedyktmitishov  staff    96B Sep 29 22:06 .github
-56808722 -rw-r--r--@  1 venedyktmitishov  staff     6B Sep 30 15:55 .gitignore
-56808723 -rw-r--r--@  1 venedyktmitishov  staff    40B Sep 12 19:50 .hintrc
-56808725 drwxr-xr-x@  3 venedyktmitishov  staff    96B Oct 16 18:46 .vscode
-54737699 drwxr-xr-x@  5 venedyktmitishov  staff   160B Sep 12 19:50 Assembly 6502
-75074457 drwxr-xr-x@  6 venedyktmitishov  staff   192B Dec 27 18:23 assets
-75073496 drwxr-xr-x@  8 venedyktmitishov  staff   256B Dec 27 18:22 docs
-75073503 -rw-r--r--@  1 venedyktmitishov  staff    11K Dec 27 18:23 README.md
-75074551 -rwxr-xr-x@  1 venedyktmitishov  staff   410B Dec 27 18:24 struct_upd.sh
-58951851 drwxr-xr-x@  3 venedyktmitishov  staff    96B Sep 29 22:06 TLA+
-54737705 drwxr-xr-x@ 15 venedyktmitishov  staff   480B Dec 27 18:23 UNIX
+total 64K
+5244424 drwxrwxr-x 10 venedykt venedykt 4.0K Dec 31 11:16 .
+5243249 drwxrwxr-x  7 venedykt venedykt 4.0K Dec 26 20:16 ..
+5244595 drwxrwxr-x  8 venedykt venedykt 4.0K Dec 31 11:18 .git
+6041451 drwxrwxr-x  3 venedykt venedykt 4.0K Sep 29 16:15 .github
+5246876 -rw-rw-r--  1 venedykt venedykt    6 Oct 10 12:39 .gitignore
+5253177 -rw-rw-r--  1 venedykt venedykt   40 Oct  2 16:16 .hintrc
+5900175 drwxrwxr-x  2 venedykt venedykt 4.0K Oct  2 16:16 .vscode
+5246891 drwxrwxr-x  2 venedykt venedykt 4.0K Oct  2 16:16 Assembly 6502
+5244655 -rw-rw-r--  1 venedykt venedykt  11K Dec 31 11:16 README.md
+6029752 drwxrwxr-x  2 venedykt venedykt 4.0K Oct  2 16:16 TLA+
+5246897 drwxrwxr-x  7 venedykt venedykt 4.0K Dec 31 11:16 UNIX
+5530932 drwxrwxr-x  2 venedykt venedykt 4.0K Dec 31 11:16 assets
+5530942 drwxrwxr-x  2 venedykt venedykt 4.0K Dec 31 11:16 docs
+5277972 -rwxrwxr-x  1 venedykt venedykt  410 Dec 26 20:18 struct_upd.sh
